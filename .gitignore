@@ -1,0 +1,14 @@
+# Secrets and local env — never commit tokens
+.env
+.env.*
+!.env.example
+
+# Dependencies and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+.DS_Store
+
+# Generated proof output (re-run: node test/run-proofs.mjs)
+test/proof-output*.txt

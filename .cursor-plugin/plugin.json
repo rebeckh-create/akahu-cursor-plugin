@@ -1,0 +1,26 @@
+{
+  "name": "akahu",
+  "version": "0.1.0",
+  "description": "Read-only access to NZ bank accounts and transactions through the Akahu open-banking API. This plugin cannot make payments or transfers.",
+  "author": {
+    "name": "Rebeckh Burns"
+  },
+  "license": "MIT",
+  "keywords": ["akahu", "open-banking", "new-zealand", "bank-accounts", "transactions", "read-only"],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "AKAHU_APP_TOKEN": {
+        "type": "string",
+        "title": "Akahu App ID Token",
+        "description": "App ID Token from https://my.akahu.nz/developers. Sent as the X-Akahu-Id header. Looks like app_token_ followed by a unique value."
+      },
+      "AKAHU_USER_TOKEN": {
+        "type": "string",
+        "title": "Akahu User Access Token",
+        "description": "User Access Token from https://my.akahu.nz/developers. Sent as the Authorization: Bearer header. Looks like user_token_ followed by a unique value."
+      }
+    },
+    "required": ["AKAHU_APP_TOKEN", "AKAHU_USER_TOKEN"]
+  }
+}

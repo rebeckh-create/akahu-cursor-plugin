@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "akahu": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["server/index.js"],
+      "env": {
+        "AKAHU_APP_TOKEN": "${AKAHU_APP_TOKEN}",
+        "AKAHU_USER_TOKEN": "${AKAHU_USER_TOKEN}"
+      }
+    }
+  }
+}

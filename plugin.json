@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "akahu",
+  "version": "0.1.0",
+  "description": "Read-only access to NZ bank accounts and transactions through the Akahu open-banking API, for balance, spending, payment-lookup and cash-flow checks. This plugin cannot make payments or transfers.",
+  "author": {
+    "name": "Rebeckh Burns"
+  },
+  "license": "MIT",
+  "homepage": "https://developers.akahu.nz",
+  "keywords": ["akahu", "open-banking", "new-zealand", "bank-accounts", "transactions", "read-only"]
+}
